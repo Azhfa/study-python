@@ -1,0 +1,112 @@
+[
+  {
+    "tema": "Geografi",
+    "pertanyaan": "Ibu kota negara Australia adalah...",
+    "pilihan": {
+      "A": "Sydney",
+      "B": "Melbourne",
+      "C": "Canberra",
+      "D": "Perth"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Sains",
+    "pertanyaan": "Unsur kimia dengan simbol 'Au' pada tabel periodik adalah...",
+    "pilihan": {
+      "A": "Perak",
+      "B": "Emas",
+      "C": "Aluminium",
+      "D": "Argon"
+    },
+    "jawaban": "B"
+  },
+  {
+    "tema": "Sejarah",
+    "pertanyaan": "Naskah Proklamasi Kemerdekaan Indonesia diketik oleh...",
+    "pilihan": {
+      "A": "Achmad Soebardjo",
+      "B": "Sukarni",
+      "C": "Sayuti Melik",
+      "D": "B.M. Diah"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Astronomi",
+    "pertanyaan": "Planet di Tata Surya yang memiliki jumlah cincin paling mencolok dan luas adalah...",
+    "pilihan": {
+      "A": "Uranus",
+      "B": "Neptunus",
+      "C": "Jupiter",
+      "D": "Saturnus"
+    },
+    "jawaban": "D"
+  },
+  {
+    "tema": "Seni & Musik",
+    "pertanyaan": "Alat musik tradisional Sasando berasal dari daerah...",
+    "pilihan": {
+      "A": "Nusa Tenggara Timur",
+      "B": "Sulawesi Selatan",
+      "C": "Maluku",
+      "D": "Kalimantan Timur"
+    },
+    "jawaban": "A"
+  },
+  {
+    "tema": "Bahasa",
+    "pertanyaan": "Antonim dari kata 'abstrak' adalah...",
+    "pilihan": {
+      "A": "Imajiner",
+      "B": "Konkret",
+      "C": "Samar",
+      "D": "Relatif"
+    },
+    "jawaban": "B"
+  },
+  {
+    "tema": "Kuliner",
+    "pertanyaan": "Bahan utama yang difermentasi untuk membuat tempe adalah...",
+    "pilihan": {
+      "A": "Kacang hijau",
+      "B": "Kacang tanah",
+      "C": "Kedelai",
+      "D": "Kacang merah"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Olahraga",
+    "pertanyaan": "Dalam pertandingan bulu tangkis, jumlah poin untuk memenangkan satu game normal (tanpa deuce) adalah...",
+    "pilihan": {
+      "A": "15",
+      "B": "20",
+      "C": "21",
+      "D": "25"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Teknologi",
+    "pertanyaan": "Protokol yang digunakan untuk mengamankan komunikasi data di web (enkripsi) adalah...",
+    "pilihan": {
+      "A": "FTP",
+      "B": "SMTP",
+      "C": "HTTP",
+      "D": "HTTPS"
+    },
+    "jawaban": "D"
+  },
+  {
+    "tema": "Ekonomi",
+    "pertanyaan": "Istilah untuk kenaikan harga barang dan jasa secara umum dan terus-menerus disebut...",
+    "pilihan": {
+      "A": "Deflasi",
+      "B": "Inflasi",
+      "C": "Resesi",
+      "D": "Stagflasi"
+    },
+    "jawaban": "B"
+  }
+]

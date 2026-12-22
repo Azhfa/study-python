@@ -1,0 +1,112 @@
+[
+  {
+    "tema": "Geografi",
+    "pertanyaan": "Selat yang memisahkan Pulau Sumatra dan Pulau Jawa adalah...",
+    "pilihan": {
+      "A": "Selat Malaka",
+      "B": "Selat Sunda",
+      "C": "Selat Bali",
+      "D": "Selat Karimata"
+    },
+    "jawaban": "B"
+  },
+  {
+    "tema": "Biologi",
+    "pertanyaan": "Organel sel tumbuhan yang berfungsi sebagai tempat fotosintesis adalah...",
+    "pilihan": {
+      "A": "Mitokondria",
+      "B": "Ribosom",
+      "C": "Kloroplas",
+      "D": "Lisosom"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Sejarah Dunia",
+    "pertanyaan": "Peradaban kuno yang membangun piramida Giza berada di sepanjang aliran sungai...",
+    "pilihan": {
+      "A": "Tigris",
+      "B": "Eufrat",
+      "C": "Nil",
+      "D": "Indus"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Fisika",
+    "pertanyaan": "Satuan SI untuk hambatan listrik adalah...",
+    "pilihan": {
+      "A": "Volt",
+      "B": "Ampere",
+      "C": "Watt",
+      "D": "Ohm"
+    },
+    "jawaban": "D"
+  },
+  {
+    "tema": "Sastra",
+    "pertanyaan": "Karya sastra lama berbentuk puisi yang terdiri dari empat baris dengan rima a-b-a-b disebut...",
+    "pilihan": {
+      "A": "Gurindam",
+      "B": "Syair",
+      "C": "Pantun",
+      "D": "Karmina"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Matematika",
+    "pertanyaan": "Bilangan prima terkecil adalah...",
+    "pilihan": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "jawaban": "C"
+  },
+  {
+    "tema": "Film & Animasi",
+    "pertanyaan": "Studio animasi asal Jepang yang memproduksi film 'Spirited Away' adalah...",
+    "pilihan": {
+      "A": "Toei Animation",
+      "B": "Studio Ghibli",
+      "C": "MAPPA",
+      "D": "Kyoto Animation"
+    },
+    "jawaban": "B"
+  },
+  {
+    "tema": "Keamanan Siber",
+    "pertanyaan": "Metode penipuan daring yang menyamar sebagai pihak terpercaya untuk mencuri data disebut...",
+    "pilihan": {
+      "A": "Phishing",
+      "B": "Caching",
+      "C": "Indexing",
+      "D": "Defragmenting"
+    },
+    "jawaban": "A"
+  },
+  {
+    "tema": "Mitologi",
+    "pertanyaan": "Dalam mitologi Yunani, dewa laut yang identik dengan trisula adalah...",
+    "pilihan": {
+      "A": "Zeus",
+      "B": "Hades",
+      "C": "Apollo",
+      "D": "Poseidon"
+    },
+    "jawaban": "D"
+  },
+  {
+    "tema": "Kesehatan",
+    "pertanyaan": "Vitamin yang diproduksi kulit manusia saat terpapar sinar matahari pagi adalah...",
+    "pilihan": {
+      "A": "Vitamin A",
+      "B": "Vitamin C",
+      "C": "Vitamin D",
+      "D": "Vitamin K"
+    },
+    "jawaban": "C"
+  }
+]
