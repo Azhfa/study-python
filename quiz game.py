@@ -1,5 +1,6 @@
 import json
 import os
+import random
 
 def quiz():
     def clear_screen():
@@ -28,52 +29,75 @@ def quiz():
                 Pilih_quiz = input(": ")
 
                 if Pilih_quiz == "1":
-                    with open("soal1.json", "r") as file:
-                        soal = json.load(file)       
+                    try:
+                        with open("soal1.json", "r") as file:
+                            soal = json.load(file)       
+                    except FileNotFoundError:
+                        soal = {}
                     clear_screen()
-
+                    
                 elif Pilih_quiz == "2":
-                    with open("soal2.json", "r") as file:
-                        soal = json.load(file)
+                    try :   
+                        with open("soal2.json", "r") as file:
+                            soal = json.load(file)
+                    except FileNotFoundError:
+                        soal = {}
                     clear_screen()
 
                 elif Pilih_quiz == "3":
                     break
 
+                else :
+                    print("pilihan tidak valid")
+                    continue
+
+                if Pilih_quiz in {"1","2"}:
                     
-                skor = 0
-                corect = 0
-                incorect = 0
+                    if not soal:
+                        print("Bank soal kosong atau tidak tersedia!")
+                        continue
+                    
+                    
+                    skor = 0
+                    corect = 0
+                    incorect = 0
 
-                for i in soal:
-                    print(i["pertanyaan"])
-                    for key, value in i["pilihan"].items():
-                        print(f"{key}.{value}")
-                    jawabanUser = input("Jawaban : ").upper()
+                    random.shuffle(soal)
+                    for i in soal:
+                        print(i["pertanyaan"])
+                        for key, value in i["pilihan"].items():
+                            print(f"{key}.{value}")
+                        while True:    
+                            jawabanUser = input("Jawaban : ").upper()
 
-                    if jawabanUser == i["jawaban"]:
-                        skor += 10
-                        corect += 1
-                    else :
-                        skor += 0
-                        incorect += 1
-                    clear_screen()
-            
+                            if jawabanUser in ["jawaban"]:
+                                break
+                            else :
+                                print("Jawaban tidak valid")
+
+                        if jawabanUser == i["pilihan"]:
+                            skor += 10
+                            corect += 1
+                        else :
+                            skor += 0
+                            incorect += 1
+                        clear_screen()
+                
 
 
-                print(f"Skor akhir anda adalah {skor}")
-                print(f"jawaban benar adalah {corect} soal")
-                print(f"jawaban salah adalah {incorect} soal")
-                print()
+                    print(f"Skor akhir anda adalah {skor}")
+                    print(f"jawaban benar adalah {corect} soal")
+                    print(f"jawaban salah adalah {incorect} soal")
+                    print()
 
                 while True:
                     ulang = input("apakah anda ingin ulang? (y/n) : ")
                     if ulang == "y" or ulang == "n":
                         break
                     else :
-                        print("pilihan tidak valid. ulangi!")
+                     print("pilihan tidak valid. ulangi!")
                 if ulang == "n":
-                    return
+                    break
 
         elif apa == "2":
             return
