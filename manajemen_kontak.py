@@ -109,9 +109,9 @@ def manajemen_kontak():
             clear_screen()
             print("SAMPAI JUMPA")
             loop = "n"
+            return
         else :
             print()
             print("TIDAK VALID")
 
 
-manajemen_kontak()

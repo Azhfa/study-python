@@ -27,12 +27,15 @@ def kalkulator():
         elif operasi == "*":
             print(f"{angka1} * {angka2} = {kali(angka1,angka2)}")
         elif operasi == "/":
-            print(f"{angka1} / {angka2} = {bagi(angka1,angka2)}")        
+            if angka2 == 0:
+                print("Pembagian tidak valid")
+            else:
+                print(f"{angka1} / {angka2} = {bagi(angka1,angka2)}")        
         else :
             print("OPERASI TIDAK VALID")
 
-        ulang = input("apakah ingin mengulanginya? y/n :").lower
+        ulang = input("apakah ingin mengulanginya? y/n :").lower()
         if ulang == "n":
             print("sampai jumpa lain kali")
+            return
 
-kalkulator()

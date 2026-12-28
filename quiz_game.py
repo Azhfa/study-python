@@ -70,12 +70,12 @@ def quiz():
                         while True:    
                             jawabanUser = input("Jawaban : ").upper()
 
-                            if jawabanUser in ["jawaban"]:
+                            if jawabanUser in i["pilihan"]:
                                 break
                             else :
                                 print("Jawaban tidak valid")
 
-                        if jawabanUser == i["pilihan"]:
+                        if jawabanUser == i["jawaban"]:
                             skor += 10
                             corect += 1
                         else :
@@ -105,4 +105,5 @@ def quiz():
         else :
             clear_screen()
             print("pilihan tidak valid. Ulangi!")
-quiz()
+
+
